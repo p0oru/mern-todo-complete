@@ -1,0 +1,22 @@
+{
+  "name": "mern-todo",
+  "version": "1.0.0",
+  "description": "MERN Stack To-Do List Application",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [
+    "mern",
+    "todo",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC"
+}
